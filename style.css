@@ -1,0 +1,127 @@
+body{
+    background-color:  hsl(330, 100%, 98%);
+    font-family: "Outfit", "serif";
+    color:hsl(30, 10%, 34%);
+    line-height: 1.6; 
+    /* font-family: "Young Serif", serif; */
+    /* "Outfit", sans-serif; */
+   
+}
+h1 ,h2{
+      font-family: "Young Serif", serif;
+      font-weight: 400;
+      
+}
+h4{
+    font-family: "Outfit", "serif";
+    color: hsl(332, 51%, 32%);
+}
+.outerbox h2{
+    color:hsl(14, 45%, 36%);
+}
+/* @media (min-width: 700px) { */
+    
+div.outerbox{
+    border: 50px white;
+    padding: 40px;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    background-color:  white;
+    width: 100%;
+    max-width: 700px;
+    border-radius: 20px;
+}
+/* } */
+/* @media (max-width: 699px) { */
+    
+div.outerbox{
+    background-color:  white;
+    overflow: hidden;
+}
+/* } */
+
+.innerbox{
+    background-color:  hsl(330, 100%, 98%);
+    font-family: "Outfit", "serif";
+    margin: 10px;
+    padding: 10px;
+    padding-left: 25px;
+    /* border-radius: 10px; */
+
+}
+
+/* @media (min-width: 700px) { */
+.imagess{
+    width: 100%;
+    /* height: fit-content; */
+    /* background-color: red; */
+    
+    overflow: hidden;
+    margin: 0px;
+    
+/* } */
+}
+.imagess img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+table{
+    width: 100%;
+}
+table  ,tr{
+    border-collapse: collapse;
+    border-bottom:  2px solid  hsl(30, 18%, 87%);
+    
+    /* background-color: red; */
+}
+td{
+    padding: 10px 0;
+}
+table tr :nth-child(2){
+    color: hsl(332, 51%, 32%);
+    font-weight: 700;
+}
+
+ul, ol {
+  margin: 0;             
+  padding-left: 1.5em;   
+   line-height: 2;
+}
+
+li::marker {
+  color: hsl(332, 51%, 32%);
+  font-weight: bold;
+}
+
+h2, h3, h4, h5, h6 {
+  margin-bottom: 0.4em;   /* Keep heading close to list */
+}
+
+section{
+    margin-bottom: 20px;
+    border-bottom: 2px solid hsl(30, 18%, 87%);
+    padding-bottom: 20px; 
+}
+@media  (max-width: 699px){
+.outerbox{
+    padding: 0px !important;
+    width: auto !important;
+    margin: 0px !important;
+      border-radius:0px !important
+    /* padding-top: 0px !important; */
+}
+body{
+    background-color: #fff;
+    margin: 0px !important;
+}
+.imagess img{
+    border-radius: 0px !important;
+}
+.inner_div{
+    padding: 20px !important;
+}
+}
